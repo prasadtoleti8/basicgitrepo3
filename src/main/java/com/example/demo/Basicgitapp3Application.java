@@ -17,5 +17,9 @@ public class Basicgitapp3Application {
 	public void m2() {
 		System.out.println("Method 2 details...");
 	}
+	
+	public void m2(BasicDTO basicDTO) {
+		System.out.println("Method 2 details..."+basicDTO);
+	}
 
 }
